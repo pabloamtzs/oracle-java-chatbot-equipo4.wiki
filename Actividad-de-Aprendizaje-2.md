@@ -1,4 +1,3 @@
-# Actividad de Aprendizaje 2:
 Siguiendo los lineamientos que hemos estado trabajando a lo largo del semestre con el proyecto del reto y las tecnologías que nos han dado a estudiar y trabajar “workshops”, llegué a los siguientes puntos de trabajo y componentes principales:
 
 1. Requerimientos del proyecto:

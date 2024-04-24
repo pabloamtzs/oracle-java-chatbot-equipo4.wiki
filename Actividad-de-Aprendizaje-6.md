@@ -1,5 +1,3 @@
-# Actividad de Aprendizaje 6
-
 # Funcionalidades del Servicio Web
 
 ## Descripción General del Back-end
